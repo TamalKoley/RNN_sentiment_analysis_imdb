@@ -1,0 +1,8 @@
+ipykernel
+tensorflow==2.15.0
+setuptools==81.0.0
+pandas
+numpy
+scikit-learn
+scikeras
+streamlit
